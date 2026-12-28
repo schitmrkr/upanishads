@@ -1,0 +1,66 @@
+.home {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #f5f5f5;
+  font-family: 'Inter', system-ui, sans-serif;
+  padding: 2rem;
+}
+.om {
+  display: block;
+  font-size: 4rem;
+  color: #f6d365;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 20px rgba(246,211,101,0.5);
+}
+.home-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.home-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #f6d365, #fda085);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.home-subtitle { color: #b8b8d1; margin-top: 0.5rem; }
+.search {
+  display: block;
+  margin: 1.5rem auto;
+  padding: 0.75rem 1.25rem;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  backdrop-filter: blur(10px);
+  outline: none;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.25rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+  padding: 1.5rem;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  backdrop-filter: blur(12px);
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  border-color: #f6d365;
+  box-shadow: 0 12px 30px rgba(246,211,101,0.25);
+}
+.card-sanskrit { font-size: 2.25rem; color: #f6d365; margin-bottom: 0.5rem; }
+.card-name { font-size: 1.1rem; font-weight: 600; margin-bottom: 0.25rem; }
+.card-desc { font-size: 0.85rem; color: #b8b8d1; }

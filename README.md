@@ -1,32 +1,19 @@
-# React + TypeScript + Vite
+# Upanishads
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React + TypeScript app (Vite) for reading the Upanishads, with an MVVM architecture.
 
-Currently, two official plugins are available:
+## Chronological History of the Upanishads
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- c. 800–500 BCE — Early principal Upanishads composed (Brihadaranyaka, Chandogya, Taittiriya, Aitareya, Kausitaki, Kena, Katha, Isha, Mundaka, Mandukya, Prashna, Shvetashvatara).
+- c. 500–200 BCE — Later Upanishads and Sutra literature; Vedanta philosophy begins to systematize.
+- c. 200 BCE – 200 CE — Classical Vedanta; Shankara (8th century CE) writes commentaries on the principal Upanishads.
+- Medieval period — Proliferation of sectarian Upanishads (Shaiva, Vaishnava, Shakta).
+- 19th–20th century — Translations by Max Müller, Paul Deussen, etc.; influence on modern philosophy and comparative religion.
+- 21st century — Digital editions and study platforms.
 
-## React Compiler
+## Run
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev   # http://localhost:4444
 ```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
