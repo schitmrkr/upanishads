@@ -1,6 +1,6 @@
 # Upanishads
 
-A React + TypeScript app (Vite) for reading the Upanishads, with an MVVM architecture.
+For reading the Upanishads.
 
 ## Chronological History of the Upanishads
 

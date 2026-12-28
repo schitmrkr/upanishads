@@ -1,0 +1,40 @@
+{
+  "id": "kena",
+  "name": "Kena Upanishad",
+  "sanskritName": "केनोपनिषद्",
+  "category": "Mukhya Upanishad",
+  "sections": [
+    {
+      "id": "1.1",
+      "name": "First Chapter",
+      "verses": [
+        {
+          "id": "1.1.1",
+          "sanskrit": "केनेषितं पतति प्रेषितं मनः केन वा प्राणः प्रथमो भवति । केनेष्टा वागियं वदति केन वा चक्षुः श्रोत्रम् ॥",
+          "transliteration": "Keneṣitaṃ patati preṣitaṃ manaḥ, kena vā prāṇaḥ prathamo bhavati, keneṣṭā vāg iyaṃ vadati, kena vā cakṣuḥ śrotram.",
+          "translations": {
+            "english": "By whom is the mind directed when it flies forth? By whom is the life-breath first upheld? By whom is this speech prompted? And who directs the eye and the ear?",
+            "nepali": "मन कसले प्रेरित गर्दा उडान भर्छ? प्राणलाई सर्वपहिले कसले धारण गर्छ? यो वाणी कसले बोलाउँछ? आँखा र कानलाई कोले निर्देशित गर्छ?"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "The question turns attention from the instruments of perception to the invisible consciousness that animates them. The senses cannot be the source of their own activity."
+          }
+        },
+        {
+          "id": "1.1.2",
+          "sanskrit": "श्रोत्रस्य श्रोत्रं मनसो मनः वाचो वाचं प्राणस्य प्राणः । चक्षुषश्चक्षुः तेऽतिमुक्ताः सर्वे तानीन्द्रियाणि ॥",
+          "transliteration": "Śrotrasya śrotraṃ manaso manaḥ, vāco vācaṃ prāṇasya prāṇaḥ, cakṣuṣaś cakṣuḥ, te 'timuktāḥ sarve tānīndriyāṇi.",
+          "translations": {
+            "english": "It is the ear of the ear, the mind of the mind, the speech of speech, the breath of breath, and the eye of the eye. Freed from the senses, the wise recognize that imperishable Self.",
+            "nepali": "यो कानको कान, मनको मन, वाणीको वाणी, प्राणको प्राण र आँखाको आँखा हो। इन्द्रियबाट मुक्त भएर बुद्धिमान्ले त्यो अविनाशी आत्मालाई चिन्छन्।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "The Self is not one more object among objects; it is the witness behind every faculty. To know it is to cease identifying with the changing instruments of knowledge."
+          }
+        }
+      ]
+    }
+  ]
+}

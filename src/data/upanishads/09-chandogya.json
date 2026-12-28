@@ -1,0 +1,59 @@
+{
+  "id": "chandogya",
+  "name": "Chandogya Upanishad",
+  "sanskritName": "छान्दोग्योपनिषद्",
+  "category": "Mukhya Upanishad",
+  "sections": [
+    {
+      "id": "1.1",
+      "name": "First Chapter",
+      "verses": [
+        {
+          "id": "1.1.1",
+          "sanskrit": "ॐ इति ह्मैतदक्षरमुद्गीथमुपासीत । ॐ इत्युद्गीथः ॥",
+          "transliteration": "Oṃ iti hy etad akṣaram udgītham upāsīta, oṃ ity udgīthaḥ.",
+          "translations": {
+            "english": "One should meditate upon this syllable Om as the Udgitha. For Om is the Udgitha.",
+            "nepali": "यो ॐ अक्षरलाई नै उद्गीथ भनेर उपासना गर्नुपर्छ। किनकि ॐ नै उद्गीथ हो।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "The sacred chant is not an empty sound; it is a support for fixing the mind on the divine, uniting breath, speech, and attention."
+          }
+        }
+      ]
+    },
+    {
+      "id": "6.8",
+      "name": "Sixth Chapter, Eighth Khanda",
+      "verses": [
+        {
+          "id": "6.8.7",
+          "sanskrit": "तत् त्वमसि श्वेतकेतो ॥",
+          "transliteration": "Tat tvam asi, Śvetaketo.",
+          "translations": {
+            "english": "That thou art, O Śvetaketu.",
+            "nepali": "हे श्वेतकेतु, त्यो तिमी नै हो।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "The words point to the identity of the individual self with the one Being from which the whole universe has sprung. The teaching is to be realized, not merely repeated."
+          }
+        },
+        {
+          "id": "6.8.12",
+          "sanskrit": "यत्र पुरुष इवान्तःप्रज्ञ आत्मानि तृप्तः ॥",
+          "transliteration": "Yatra puruṣa iva āntaḥprajña ātmani tṛptaḥ.",
+          "translations": {
+            "english": "Where one is inwardly conscious, content in the Self, and free from the notion of a separate self.",
+            "nepali": "जहाँ मानिस भित्रप्रज्ञ भएर आफ्नै आत्मामा सन्तुष्ट हुन्छ र अलग्गै 'म' भन्ने भावबाट मुक्त हुन्छ।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "Contentment in the Self follows from seeing that the essence within and the essence of the universe are one."
+          }
+        }
+      ]
+    }
+  ]
+}

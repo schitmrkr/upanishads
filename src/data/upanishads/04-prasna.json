@@ -1,0 +1,40 @@
+{
+  "id": "prasna",
+  "name": "Prashna Upanishad",
+  "sanskritName": "प्रश्नोपनिषद्",
+  "category": "Mukhya Upanishad",
+  "sections": [
+    {
+      "id": "1.1",
+      "name": "First Question",
+      "verses": [
+        {
+          "id": "1.1.1",
+          "sanskrit": "अथ हैवमेधसः सत्यकामः सोमशुष्माः सुकेषाः कौसल्यो गार्ग्यः कौरव्यः पैलस्य मातुलः ॥",
+          "transliteration": "Atha haiva Medhasaḥ Satyakāmaḥ, Śomaśuṣmāḥ, Sukeṣāḥ, Kauśalyaḥ, Gārgyaḥ, Kauravyaḥ, Pailasya mātulaḥ.",
+          "translations": {
+            "english": "Then there came to the sage Pippalada the seekers Satyakama, Somaśuṣmā, Sukeṣa, Kauśalya, Gārgya, and Kauravya, along with others.",
+            "nepali": "त्यसपछि सत्यकाम, सोमशुष्मा, सुकेश, कौसल्य, गार्ग्य र कौरव्य आदि जिज्ञासुहरू ऋषि पिप्पलादको समीपमा आए।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "The assembly of earnest questioners establishes that this teaching is given in response to sincere inquiry, not as a dogma imposed from outside."
+          }
+        },
+        {
+          "id": "1.1.2",
+          "sanskrit": "ते ह समागत्य पिप्पलादमुपसत्सादयित्वा नमस्कृत्योचुः । अध्यापयास्मान् भगवन् परमं ब्रह्म ॥",
+          "transliteration": "Te ha samāgatya Pippalādam upasatsādayitvā namaskṛtyocuḥ, adhyāpayāsmān bhagavān paramaṃ brahma.",
+          "translations": {
+            "english": "Having approached Pippalada with due homage, they said: Teach us, revered one, that supreme Brahman.",
+            "nepali": "उनीहरूले पिप्पलादलाई सम्मानपूर्वक नमस्कार गरी भने: हे भगवान्, हामीलाई त्यो परम ब्रह्मको उपदेश दिनुहोस्।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "The request is singular though the questions are six: all inquiries about life, breath, and mind finally converge on the knowledge of Brahman."
+          }
+        }
+      ]
+    }
+  ]
+}

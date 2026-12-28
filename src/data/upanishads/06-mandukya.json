@@ -1,0 +1,53 @@
+{
+  "id": "mandukya",
+  "name": "Mandukya Upanishad",
+  "sanskritName": "माण्डूक्योपनिषद्",
+  "category": "Mukhya Upanishad",
+  "sections": [
+    {
+      "id": "1.1",
+      "name": "Mandukya Mantras",
+      "verses": [
+        {
+          "id": "1.1.1",
+          "sanskrit": "ॐ इत्येतदक्षरमिदं सर्वं तस्य व्याख्यानम् । अतीतानागतवर्तमानं सर्वमोमेव ॥",
+          "transliteration": "Oṃ ity etad akṣaram idaṃ sarvaṃ, tasya vyākhyānam, atītānāgata-vartamānaṃ sarvam om eva.",
+          "translations": {
+            "english": "Om, this syllable, is all this. Its explanation is: everything that was, everything that is, and everything that will be is merely Om.",
+            "nepali": "ॐ भन्ने यो अक्षर नै यो सबै हो। यसको व्याख्या यही हो: भइसकेको, भइरहेको र हुने सबै कुरा केवल ॐ नै हो।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "The syllable Om is presented as the whole of experience, encompassing all three states of time, because it points to the one consciousness underlying them."
+          }
+        },
+        {
+          "id": "1.1.2",
+          "sanskrit": "सर्वं हि परं ब्रह्म अयमात्मा ब्रह्म ॥",
+          "transliteration": "Sarvaṃ hi paraṃ brahma, ayam ātmā brahma.",
+          "translations": {
+            "english": "For all this is indeed supreme Brahman; this very Self is Brahman.",
+            "nepali": "किनकि यो सबै परम ब्रह्म नै हो; यही आत्मा ब्रह्म हो।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "The identity of the individual Self with Brahman is the heart of the teaching: there is no second reality apart from consciousness."
+          }
+        },
+        {
+          "id": "1.1.7",
+          "sanskrit": "नान्तःप्रज्ञं न बहिःप्रज्ञं नोभयतःप्रज्ञं न प्रज्ञानघनं नोन्मुखम् । अदृश्यमव्यवहार्यमग्राह्यमलक्षणम् ॥",
+          "transliteration": "Nāntaḥprajñaṃ na bahiḥprajñaṃ nobhayataḥprajñaṃ na prajñānaghanaṃ nonmukham, adṛśyam avyavahāryam agrāhyam alakṣaṇam.",
+          "translations": {
+            "english": "It is not inwardly conscious, not outwardly conscious, not both, nor a mass of consciousness; it is not turned outward. Unseen, beyond transaction, ungraspable, without distinguishing marks.",
+            "nepali": "यो न भित्रप्रज्ञ, न बाहिरप्रज्ञ, न दुवैतर्फप्रज्ञ, न प्रज्ञानघन हो, न बाहिरमुख नै। अदृश्य, अव्यवहार्य, अग्राह्य र लक्षणरहित छ।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "The fourth state, turiya, is not a fourth experience added to the other three but the ever-present witness of waking, dreaming, and deep sleep."
+          }
+        }
+      ]
+    }
+  ]
+}

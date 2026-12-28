@@ -1,0 +1,53 @@
+{
+  "id": "isa",
+  "name": "Isha Upanishad",
+  "sanskritName": "ईशोपनिषद्",
+  "category": "Mukhya Upanishad",
+  "sections": [
+    {
+      "id": "1.1",
+      "name": "Isha Mantras",
+      "verses": [
+        {
+          "id": "1.1.1",
+          "sanskrit": "ईशावास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् । तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ॥",
+          "transliteration": "Īśāvāsyam idaṃ sarvaṃ yat kiñca jagatyāṃ jagat, tena tyaktena bhuñjīthā mā gṛdhaḥ kasya svid dhanam.",
+          "translations": {
+            "english": "All this—whatever moves in this moving world—is pervaded by the Lord. Therefore, enjoy what is given with a renouncing spirit, and do not covet anyone's wealth.",
+            "nepali": "यस चलायमान संसारमा जति केही चल्छ, सबै प्रभुले व्याप्त गर्नुभएको छ। त्यसैले त्यागपूर्वक प्राप्त कुराको उपभोग गर, अरुको धनप्रति लोभ नगर।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "Because the Self alone is the inner controller of every being, ownership belongs to no one absolutely. Renunciation here is not avoidance of life but an attitude of non-possessiveness while using what is granted."
+          }
+        },
+        {
+          "id": "1.1.2",
+          "sanskrit": "कुर्वन्नेवेह कर्माणि जीवेच्छतं समाः । एवं त्वयि नान्यथेतोऽस्ति कर्म न लिप्यते नरः ॥",
+          "transliteration": "Kurvann eva iha karmāṇi jīvec chataṃ samāḥ, evaṃ tvayi nānyatheto 'sti karma na lipyate naraḥ.",
+          "translations": {
+            "english": "Performing action alone in this world, one may live a hundred years. Thus, and not otherwise, action does not cling to a person.",
+            "nepali": "यस संसारमा कर्म गर्दै नै मानिस सय वर्षसम्म बाँच्न सक्छ। यसरी मात्र कर्मले मानिसलाई बाँध्दैन, अन्यथा होइन।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "Freedom is not found by fleeing duty, but by acting without attachment to results. Work performed as an offering to the Lord leaves no karmic imprint."
+          }
+        },
+        {
+          "id": "1.1.3",
+          "sanskrit": "असुर्याणि ते सावरणान्यन्तरात्मन् । तेषां प्रवेशं न पश्यति यस्त्वात्मानं निहन्ति ॥",
+          "transliteration": "Asuryāṇi te sāvaraṇāny antarātman, teṣāṃ praveśaṃ na paśyati yas tv ātmānaṃ nihanti.",
+          "translations": {
+            "english": "Into universes devoid of light, shrouded in darkness, enters one who destroys the self. Such a one does not see the realm of the Inner Self.",
+            "nepali": "जसले आफ्नै आत्मालाई नष्ट गर्छ, उसले प्रकाशरहित अन्धकारमय लोकमा प्रवेश गर्छ र अन्तरात्माको लोक देख्न सक्दैन।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "The darkness spoken of is ignorance of one's own true nature. Turning away from the Self is the only real loss, for it hides the very light by which everything is known."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,33 +1,30 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { useUpanishadList } from '../viewmodels/useUpanishads';
+import SiteHeader from '../components/SiteHeader';
 import './HomeView.css';
 
 export default function HomeView() {
-  const list = useUpanishadList();
-  const [q, setQ] = useState('');
-  const filtered = list.filter(u =>
-    u.name.toLowerCase().includes(q.toLowerCase()) ||
-    u.sanskrit.includes(q) ||
-    u.description.toLowerCase().includes(q.toLowerCase())
-  );
   return (
-      <div className="home">
-      <div className="home-header">
-        <span className="om">ॐ</span>
-        <h1 className="home-title">Upanishads</h1>
-        <p className="home-subtitle">Ancient wisdom, modern reading</p>
-      </div>
-      <input className="search" placeholder="Search upanishads..." value={q} onChange={e => setQ(e.target.value)} />
-      <div className="grid">
-        {filtered.map(u => (
-          <Link to={`/read/${u.id}`} className="card" key={u.id}>
-            <div className="card-sanskrit">{u.sanskrit}</div>
-            <div className="card-name">{u.name}</div>
-            <div className="card-desc">{u.description}</div>
+    <>
+      <SiteHeader />
+      <main className="page-shell home">
+        <section className="hero">
+          <p className="eyebrow">दश प्रधान उपनिषद् · Ten Principal Upanishads</p>
+          <div className="hero-emblem" aria-hidden="true">
+            <span className="hero-emblem-inner">ॐ</span>
+          </div>
+          <h1 className="hero-title">The Upanishads</h1>
+          <div className="ornament hero-ornament" aria-hidden="true">
+            <span className="ornament-mark">◆</span>
+          </div>
+          <p className="hero-subtitle">
+            Timeless dialogues on the nature of the Self, preserved in Sanskrit and
+            presented one verse at a time.
+          </p>
+          <Link to="/library" className="hero-cta">
+            Browse Upanishads <span aria-hidden="true">→</span>
           </Link>
-        ))}
-      </div>
-    </div>
+        </section>
+      </main>
+    </>
   );
 }

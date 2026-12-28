@@ -1,0 +1,40 @@
+{
+  "id": "aitareya",
+  "name": "Aitareya Upanishad",
+  "sanskritName": "ऐतरेयोपनिषद्",
+  "category": "Mukhya Upanishad",
+  "sections": [
+    {
+      "id": "1.1",
+      "name": "First Chapter",
+      "verses": [
+        {
+          "id": "1.1.1",
+          "sanskrit": "ॐ अग्निर्वै देवानामवमः पुरोहितः । इन्द्रो मध्यमोऽधिपतिः ॥",
+          "transliteration": "Oṃ agnir vai devānām avamaḥ purohitaḥ, indro madhyamo 'dhipatiḥ.",
+          "translations": {
+            "english": "Agni is indeed the lowest of the gods, the householder-priest; Indra is the middle one, the overlord.",
+            "nepali": "अग्नि नै देवताहरूमध्ये अवमस्तरका पुरोहित हुन्; इन्द्र मध्यमस्तरका अधिपति हुन्।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "The creation account begins with the ordering of the cosmos and the offices of the deities, leading gradually to the emergence of the human being and consciousness."
+          }
+        },
+        {
+          "id": "1.1.2",
+          "sanskrit": "आत्मा वा इदमेक एवाग्र आसीत् । नान्यत् किञ्चन मिषत् ॥",
+          "transliteration": "Ātmā vā idam eka evāgra āsīt, nānyat kiñcana miṣat.",
+          "translations": {
+            "english": "Verily, in the beginning this universe was the Self alone, one and undivided. Nothing else whatsoever existed.",
+            "nepali": "सुरुवातमा यो सबै केवल एक आत्मा नै थियो। अरू केही पनि विद्यमान थिएन।"
+          },
+          "commentary": {
+            "author": "Shankaracharya",
+            "text": "Before name and form arise, there is only the one Self. All later multiplicity is a manifestation of that single reality, not a second principle."
+          }
+        }
+      ]
+    }
+  ]
+}
