@@ -1,51 +1,52 @@
 :root,
 [data-theme='dark'] {
-  --bg: #17120f;
-  --surface: #211a16;
-  --surface-tint: #2c221c;
-  --ink: #f5ebda;
-  --ink-soft: #cbbba3;
-  --ink-faint: #9c8a73;
-  --accent: #d9734f;
-  --accent-deep: #8e3d24;
-  --accent-soft: rgba(217, 115, 79, 0.16);
-  --on-accent: #1c1410;
-  --gold: #d4a55a;
-  --gold-soft: #6b5334;
-  --line: #3a2e26;
-  --line-strong: #554338;
-  --header-bg: rgba(23, 18, 15, 0.9);
-  --glow-1: rgba(45, 34, 27, 0.9);
-  --glow-2: rgba(107, 83, 52, 0.16);
-  --shadow: 0 12px 32px rgba(0, 0, 0, 0.36);
-  --shadow-hover: 0 18px 42px rgba(0, 0, 0, 0.5);
+  --bg: #050814;
+  --surface: #0a0f23;
+  --surface-tint: #0e1530;
+  --ink: #eae0d0;
+  --ink-soft: #cfc2b2;
+  --ink-faint: #9a8e84;
+  --accent: #d89a4e;
+  --accent-deep: #b87a34;
+  --accent-soft: rgba(216, 154, 78, 0.14);
+  --on-accent: #050814;
+  --gold: #b08d5e;
+  --gold-soft: rgba(176, 141, 94, 0.35);
+  --line: rgba(234, 224, 208, 0.15);
+  --line-strong: rgba(234, 224, 208, 0.28);
+  --header-bg: rgba(5, 8, 20, 0.9);
+  --glow-1: rgba(18, 27, 58, 0.85);
+  --glow-2: rgba(216, 154, 78, 0.06);
+  --shadow: 0 12px 34px rgba(0, 0, 0, 0.5);
+  --shadow-hover: 0 18px 60px rgba(0, 0, 0, 0.65);
 }
 
 [data-theme='light'] {
-  --bg: #faf5ea;
-  --surface: #fffdf8;
-  --surface-tint: #f5ecd9;
-  --ink: #2a2018;
-  --ink-soft: #5d5042;
-  --ink-faint: #8a7a66;
-  --accent: #a34226;
-  --accent-deep: #7b2d17;
-  --accent-soft: #f6e5dc;
-  --on-accent: #fffdf8;
-  --gold: #b8873d;
-  --gold-soft: #e8d6b5;
-  --line: #e3d6be;
-  --line-strong: #cfbc9b;
-  --header-bg: rgba(250, 245, 234, 0.9);
-  --glow-1: rgba(255, 252, 244, 0.95);
-  --glow-2: rgba(232, 214, 181, 0.28);
-  --shadow: 0 12px 32px rgba(74, 46, 22, 0.08);
-  --shadow-hover: 0 18px 42px rgba(74, 46, 22, 0.14);
+  --bg: #f4eddd;
+  --surface: #faf5e8;
+  --surface-tint: #ede4cf;
+  --ink: #1f2a4d;
+  --ink-soft: #3f4663;
+  --ink-faint: #6a618a;
+  --accent: #ae3b22;
+  --accent-deep: #8a2b16;
+  --accent-soft: rgba(174, 59, 34, 0.08);
+  --on-accent: #f7efe2;
+  --gold: #7c6230;
+  --gold-soft: rgba(124, 98, 48, 0.35);
+  --line: rgba(31, 42, 77, 0.14);
+  --line-strong: rgba(31, 42, 77, 0.25);
+  --header-bg: rgba(244, 237, 221, 0.9);
+  --glow-1: rgba(255, 252, 244, 0.7);
+  --glow-2: rgba(176, 141, 94, 0.12);
+  --shadow: 0 12px 34px rgba(31, 42, 77, 0.09);
+  --shadow-hover: 0 18px 60px rgba(31, 42, 77, 0.14);
 }
 
 :root {
+  --font-label: 'Cinzel', Georgia, serif;
   --font-display: 'Cormorant Garamond', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
-  --font-devanagari: 'Noto Serif Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', serif;
+  --font-devanagari: 'Tiro Devanagari Sanskrit', 'Noto Serif Devanagari', 'Kohinoor Devanagari', serif;
   --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
 
   font-family: var(--font-ui);
@@ -116,10 +117,10 @@ input {
 }
 
 .eyebrow {
-  font-family: var(--font-ui);
+  font-family: var(--font-label);
   font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.2em;
+  font-weight: 500;
+  letter-spacing: 0.28em;
   text-transform: uppercase;
   color: var(--gold);
 }
@@ -136,8 +137,8 @@ input {
 .ornament::after {
   content: '';
   height: 1px;
-  width: 64px;
-  background: linear-gradient(90deg, transparent, var(--gold-soft));
+  width: 40px;
+  background: var(--line-strong);
 }
 
 .ornament::after {
@@ -204,10 +205,11 @@ input {
 }
 
 .brand-name {
-  font-family: var(--font-display);
-  font-size: 1.4rem;
-  font-weight: 600;
-  letter-spacing: 0.01em;
+  font-family: var(--font-label);
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
   color: var(--ink);
 }
 
