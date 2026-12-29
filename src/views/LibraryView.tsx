@@ -96,7 +96,6 @@ export default function LibraryView() {
           <div className="ornament" aria-hidden="true">
             <span className="ornament-mark">◆</span>
           </div>
-          <p>सत्यमेव जयते · Truth alone triumphs</p>
         </footer>
       </main>
     </>

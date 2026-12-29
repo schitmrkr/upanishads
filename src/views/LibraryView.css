@@ -62,7 +62,7 @@
 }
 
 .library-count {
-  font-size: 0.7rem;
+  font-size: 0.5rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -102,6 +102,7 @@
   align-items: baseline;
   justify-content: space-between;
   gap: 12px;
+  margin-bottom: 15px;
 }
 
 .card-number {
@@ -113,7 +114,7 @@
 
 .card-sanskrit {
   font-family: var(--font-devanagari);
-  font-size: 1.2rem;
+  font-size: 0.98rem;
   color: var(--accent);
 }
 
@@ -125,7 +126,7 @@
 
 .card-category {
   margin-top: 5px;
-  font-size: 0.66rem;
+  font-size: 0.5rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
