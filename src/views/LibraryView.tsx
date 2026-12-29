@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import SiteHeader from '../components/SiteHeader';
+import ThemeSwitch from '../components/ThemeSwitch';
 import { useUpanishadList } from '../viewmodels/useUpanishads';
 import './LibraryView.css';
 
@@ -23,7 +23,9 @@ export default function LibraryView() {
 
   return (
     <>
-      <SiteHeader backLabel="Home" />
+      <div className="theme-corner">
+        <ThemeSwitch />
+      </div>
       <main className="page-shell library-page">
         <header className="library-heading">
           <p className="eyebrow">The Library · उपनिषद्</p>
@@ -57,7 +59,12 @@ export default function LibraryView() {
             {filtered.map((u, index) => {
               const verseCount = u.sections.reduce((sum, s) => sum + s.verses.length, 0);
               return (
-                <Link to={`/read/${u.id}`} className="text-card" key={u.id}>
+                <Link
+                  to={`/read/${u.id}`}
+                  className="text-card"
+                  key={u.id}
+                  style={{ animationDelay: `${60 + Math.min(index, 8) * 35}ms` }}
+                >
                   <div className="card-top">
                     <span className="card-number">{String(index + 1).padStart(2, '0')}</span>
                     <span className="card-sanskrit">{u.sanskritName}</span>

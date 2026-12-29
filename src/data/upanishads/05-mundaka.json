@@ -3,57 +3,5 @@
   "name": "Mundaka Upanishad",
   "sanskritName": "मुण्डकोपनिषद्",
   "category": "Mukhya Upanishad",
-  "sections": [
-    {
-      "id": "1.1",
-      "name": "First Mundaka",
-      "verses": [
-        {
-          "id": "1.1.1",
-          "sanskrit": "अथ ह शौनको हिलिरण्याबिः कुलपतिः तपसा कामकल्पः ॥",
-          "transliteration": "Atha ha Śaunako Hiliraṇyābiḥ kulapatiḥ tapasā kāmakalpaḥ.",
-          "translations": {
-            "english": "Then Śaunaka, the great householder descended from Hiliraṇyābha, possessed of austerity and noble desire, approached Angiras.",
-            "nepali": "त्यसपछि हिलिरण्याबीको वंशका कुलपति शौनक, जसले तपस्याले कामनालाई शुद्ध गरेका थिए, अङ्गिराको समीपमा गए।"
-          },
-          "commentary": {
-            "author": "Shankaracharya",
-            "text": "Discipline of life prepares the mind to distinguish between the merely useful and the ultimately true. The dialogue that follows defines higher knowledge."
-          }
-        },
-        {
-          "id": "1.1.4",
-          "sanskrit": "तस्मादेतद्ब्रह्मजिज्ञासायं ब्रह्मविद्यां गुरुमेवाभिगच्छेत् समित्पाणिः श्रोत्रियं ब्रह्मनिष्ठम् ॥",
-          "transliteration": "Tasmād etad brahma-jijñāsāyaṃ brahmavidyāṃ gurum evābhigacchet samitpāṇiḥ śrotriyaṃ brahma-niṣṭham.",
-          "translations": {
-            "english": "Therefore, to know that Brahman, one must approach a teacher who is learned in the Vedas and established in Brahman, carrying fuel in hand.",
-            "nepali": "त्यसैले त्यो ब्रह्म जान्न चाहनेले वेदज्ञ र ब्रह्मनिष्ठ गुरुको समीपमा समिधा हातमा लिएर जानुपर्छ।"
-          },
-          "commentary": {
-            "author": "Shankaracharya",
-            "text": "Scripture alone does not remove ignorance; living contact with a realized guide is prescribed, together with humility and service."
-          }
-        }
-      ]
-    },
-    {
-      "id": "3.1",
-      "name": "Third Mundaka, First Khanda",
-      "verses": [
-        {
-          "id": "3.1.6",
-          "sanskrit": "सत्यमेव जयते नानृतं सत्येन पन्था विततो देवयानः । येनाक्रमन्त्यृषयो ह्याप्तकामा यत्र तत्सत्यस्य परमं निधानम् ॥",
-          "transliteration": "Satyam eva jayate nānṛtaṃ, satyena panthā vitato devayānaḥ, yenākramanty ṛṣayo hy āptakāmā yatra tat satyasya paramaṃ nidhānam.",
-          "translations": {
-            "english": "Truth alone triumphs, not falsehood. Through truth the divine path is spread out, by which the sages whose desires are fulfilled reach the supreme abode of truth.",
-            "nepali": "सत्यले नै विजय प्राप्त गर्छ, असत्यले होइन। सत्यद्वारा नै देवयान मार्ग विस्तारित छ, जसले गरेर कामना पूरा भएका ऋषिहरू सत्यको परम निधानमा पुग्छन्।"
-          },
-          "commentary": {
-            "author": "Shankaracharya",
-            "text": "Truth here is not mere factual accuracy but the reality of the Self, which never contradicts itself. Falsehood binds because it turns the mind away from what is."
-          }
-        }
-      ]
-    }
-  ]
+  "sections": []
 }

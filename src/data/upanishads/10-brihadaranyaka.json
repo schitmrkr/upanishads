@@ -3,44 +3,5 @@
   "name": "Brihadaranyaka Upanishad",
   "sanskritName": "बृहदारण्यकोपनिषद्",
   "category": "Mukhya Upanishad",
-  "sections": [
-    {
-      "id": "1.3",
-      "name": "First Chapter, Third Brahmana",
-      "verses": [
-        {
-          "id": "1.3.28",
-          "sanskrit": "असतो मा सद्गमय । तमसो मा ज्योतिर्गमय । मृत्योर्मा अमृतं गमय ॥",
-          "transliteration": "Asato mā sad gamaya, tamaso mā jyotir gamaya, mṛtyor mā amṛtaṃ gamaya.",
-          "translations": {
-            "english": "Lead me from the unreal to the Real, from darkness to Light, from death to Immortality.",
-            "nepali": "मलाई असत्यबाट सत्यतर्फ, अन्धकारबाट प्रकाशतर्फ र मृत्युबाट अमृततर्फ लैजानुहोस्।"
-          },
-          "commentary": {
-            "author": "Shankaracharya",
-            "text": "This threefold prayer marks the whole movement of spiritual life: turning from appearances to being, from ignorance to knowledge, and from mortality to the Self that never dies."
-          }
-        }
-      ]
-    },
-    {
-      "id": "1.4",
-      "name": "First Chapter, Fourth Brahmana",
-      "verses": [
-        {
-          "id": "1.4.10",
-          "sanskrit": "अहं ब्रह्मास्मि ॥",
-          "transliteration": "Ahaṃ brahmāsmi.",
-          "translations": {
-            "english": "I am Brahman.",
-            "nepali": "म ब्रह्म हुँ।"
-          },
-          "commentary": {
-            "author": "Shankaracharya",
-            "text": "Yajnavalkya's declaration is not an assertion of ego but the direct recognition that the 'I' in its true nature is the unbounded Self, identical with Brahman."
-          }
-        }
-      ]
-    }
-  ]
+  "sections": []
 }

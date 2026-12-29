@@ -1,11 +1,13 @@
 import { Link } from 'react-router-dom';
-import SiteHeader from '../components/SiteHeader';
+import ThemeSwitch from '../components/ThemeSwitch';
 import './HomeView.css';
 
 export default function HomeView() {
   return (
     <>
-      <SiteHeader />
+      <div className="theme-corner">
+        <ThemeSwitch />
+      </div>
       <main className="page-shell home">
         <section className="hero">
           <p className="eyebrow">दश प्रधान उपनिषद् · Ten Principal Upanishads</p>

@@ -3,44 +3,5 @@
   "name": "Taittiriya Upanishad",
   "sanskritName": "तैत्तिरीयोपनिषद्",
   "category": "Mukhya Upanishad",
-  "sections": [
-    {
-      "id": "1.1",
-      "name": "Shiksha Valli",
-      "verses": [
-        {
-          "id": "1.1.1",
-          "sanskrit": "ॐ सह नाववतु सह नौ भुनक्तु सह वीर्यं करवावहै । तेजस्वि नावधीतमस्तु मा विद्विषावहै ॥",
-          "transliteration": "Oṃ saha nāv avatu, saha nau bhunaktu, saha vīryaṃ karavāvahai, tejasvi nāv adhītam astu mā vidviṣāvahai.",
-          "translations": {
-            "english": "Om, may the Lord protect both of us together, may he nourish us together, may we work together with vigor; may our study be brilliant, and may we not harbor ill will.",
-            "nepali": "ॐ, प्रभुले हामी दुवैलाई सँगै रक्षा गरुन्, सँगै पोषण गरुन्, हामी दुवै सँगै साहसका साथ अघि बढौँ; हाम्रो अध्ययन तेजस्वी होस्, हामीबीच कोई द्वेष नहोस्।"
-          },
-          "commentary": {
-            "author": "Shankaracharya",
-            "text": "The invocation of peace frames learning as a shared pursuit. A mind clouded by rivalry cannot receive knowledge, so harmony between teacher and student comes first."
-          }
-        }
-      ]
-    },
-    {
-      "id": "2.1",
-      "name": "Brahma Valli",
-      "verses": [
-        {
-          "id": "2.1.1",
-          "sanskrit": "सत्यं ज्ञानमनन्तं ब्रह्म । यो वेद निहितं गुहायाम् परमे व्योमन् । सोऽश्नुते सर्वान् कामान् सह ब्रह्मणा सम्प्रज्ञानेन ॥",
-          "transliteration": "Satyaṃ jñānam anantaṃ brahma, yo veda nihitaṃ guhāyāṃ parame vyoman, so 'śnute sarvān kāmān saha brahmaṇā samprajñānena.",
-          "translations": {
-            "english": "Brahman is truth, knowledge, and infinity. One who knows it seated in the secret place within the heart, in the highest space, attains all desires together with Brahman through clear understanding.",
-            "nepali": "ब्रह्म सत्य, ज्ञान र अनन्त हो। जसले यसलाई हृदयको गोप्य स्थानमा, परम आकाशमा विराजमान भएको जान्दछ, उसले स्पष्ट ज्ञानद्वारा ब्रह्मसँगै सबै कामना प्राप्त गर्छ।"
-          },
-          "commentary": {
-            "author": "Shankaracharya",
-            "text": "Truth, knowledge, and infinity are not three separate attributes but the very nature of Brahman. Knowing this inside the heart removes the sense of lack."
-          }
-        }
-      ]
-    }
-  ]
+  "sections": []
 }

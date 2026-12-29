@@ -50,7 +50,7 @@
   --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
 
   font-family: var(--font-ui);
-  font-size: 16px;
+    font-size: 15px;
   line-height: 1.55;
   color: var(--ink);
   background: var(--bg);
@@ -80,6 +80,27 @@ body {
 
 #root {
   min-height: 100svh;
+}
+
+@keyframes fade-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 a {
@@ -113,7 +134,7 @@ input {
 .page-shell {
   max-width: 1120px;
   margin: 0 auto;
-  padding: 0 24px 80px;
+  padding: 0 24px 48px;
 }
 
 .eyebrow {
@@ -150,80 +171,11 @@ input {
   line-height: 1;
 }
 
-.site-header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: var(--header-bg);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--line);
-}
-
-.site-header::before {
-  content: '';
-  display: block;
-  height: 3px;
-  background: linear-gradient(90deg, var(--accent-deep), var(--gold), var(--accent-deep));
-}
-
-.site-header-inner {
-  max-width: 1120px;
-  margin: 0 auto;
-  padding: 12px 24px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  text-decoration: none;
-}
-
-.brand-seal {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  border: 1px solid var(--gold);
-  outline: 1px solid var(--gold-soft);
-  outline-offset: 3px;
-  display: grid;
-  place-items: center;
-  font-family: var(--font-devanagari);
-  font-size: 1.35rem;
-  color: var(--accent);
-  background: var(--surface);
-}
-
-.brand-words {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.1;
-}
-
-.brand-name {
-  font-family: var(--font-label);
-  font-size: 1.05rem;
-  font-weight: 500;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--ink);
-}
-
-.brand-sanskrit {
-  font-family: var(--font-devanagari);
-  font-size: 0.7rem;
-  color: var(--ink-faint);
-  letter-spacing: 0.04em;
-}
-
-.header-actions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+.theme-corner {
+  position: fixed;
+  top: 16px;
+  right: 20px;
+  z-index: 20;
 }
 
 .header-link {
@@ -293,6 +245,6 @@ input {
   }
 
   .page-shell {
-    padding: 0 16px 56px;
+    padding: 0 16px 36px;
   }
 }
