@@ -23,6 +23,9 @@ export default function LibraryView() {
 
   return (
     <>
+      <Link to="/" className="header-link library-back">
+        <span aria-hidden="true">←</span>
+      </Link>
       <div className="theme-corner">
         <ThemeSwitch />
       </div>
