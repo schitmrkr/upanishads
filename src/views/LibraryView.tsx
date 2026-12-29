@@ -29,7 +29,6 @@ export default function LibraryView() {
       <main className="page-shell library-page">
         <header className="library-heading">
           <p className="eyebrow">The Library · उपनिषद्</p>
-          <h1>Browse the Upanishads</h1>
           <div className="ornament library-ornament" aria-hidden="true">
             <span className="ornament-mark">◆</span>
           </div>
